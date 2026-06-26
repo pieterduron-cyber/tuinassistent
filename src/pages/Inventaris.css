@@ -1,0 +1,173 @@
+.inventaris-filters {
+  display: flex;
+  gap: var(--ruimte-m);
+  margin-bottom: var(--ruimte-l);
+  flex-wrap: wrap;
+}
+
+.zoek-input { flex: 1; min-width: 200px; }
+.filter-select { width: 160px; }
+
+.inventaris-layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: var(--ruimte-l);
+  align-items: start;
+}
+
+/* Plant lijst */
+.planten-lijst {
+  background: var(--kleur-wit);
+  border: 1px solid var(--kleur-rand);
+  border-radius: var(--rond-m);
+  overflow: hidden;
+  box-shadow: var(--schaduw-s);
+}
+
+.plant-rij {
+  display: flex;
+  align-items: center;
+  gap: var(--ruimte-m);
+  padding: var(--ruimte-m) var(--ruimte-l);
+  border-bottom: 1px solid var(--kleur-rand);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.plant-rij:last-child { border-bottom: none; }
+.plant-rij:hover { background: var(--kleur-licht); }
+.plant-rij.geselecteerd { background: var(--kleur-dauw); border-left: 3px solid var(--kleur-woud); }
+
+.plant-icoon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--rond-s);
+  background: var(--kleur-dauw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.plant-icoon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.plant-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.plant-naam {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--kleur-mos);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.plant-latijn {
+  display: block;
+  font-size: 12px;
+  color: var(--kleur-tekst-dim);
+  font-style: italic;
+}
+
+.plant-meta {
+  display: flex;
+  gap: var(--ruimte-m);
+  margin-top: 2px;
+}
+
+.plant-meta span {
+  font-size: 12px;
+  color: var(--kleur-tekst-dim);
+}
+
+.plant-status-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.plant-type-tag {
+  font-size: 11px;
+  color: var(--kleur-tekst-dim);
+}
+
+/* Detail panel */
+.plant-detail {
+  position: sticky;
+  top: 76px;
+}
+
+.plant-detail-inhoud {
+  padding: var(--ruimte-l);
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: var(--ruimte-l);
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.detail-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--kleur-tekst-dim);
+}
+
+.detail-notities {
+  background: var(--kleur-licht);
+  border-radius: var(--rond-s);
+  padding: var(--ruimte-m);
+  margin-bottom: var(--ruimte-l);
+}
+
+.detail-notities p {
+  font-size: 14px;
+  color: var(--kleur-tekst-zacht);
+  line-height: 1.5;
+  margin-top: 4px;
+}
+
+.detail-snelle-acties {
+  margin-top: var(--ruimte-l);
+  padding-top: var(--ruimte-l);
+  border-top: 1px solid var(--kleur-rand);
+}
+
+.snelle-status-knoppen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.actief-status {
+  background: var(--kleur-dauw) !important;
+  border-color: var(--kleur-loof) !important;
+  color: var(--kleur-woud) !important;
+}
+
+@media (max-width: 900px) {
+  .inventaris-layout { grid-template-columns: 1fr; }
+  .plant-detail { position: static; }
+}

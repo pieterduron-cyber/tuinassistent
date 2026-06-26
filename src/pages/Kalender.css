@@ -1,0 +1,256 @@
+.maanden-nav {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1px;
+  background: var(--kleur-rand);
+  margin-bottom: var(--ruimte-l);
+  overflow: hidden;
+}
+
+.maand-knop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 4px;
+  border: none;
+  background: var(--kleur-wit);
+  cursor: pointer;
+  transition: all 0.15s;
+  gap: 4px;
+}
+
+.maand-knop:hover { background: var(--kleur-licht); }
+
+.maand-knop.actief.seizoen-lente { background: #e8f5e9; }
+.maand-knop.actief.seizoen-zomer { background: #fffde7; }
+.maand-knop.actief.seizoen-herfst { background: #fff3e0; }
+.maand-knop.actief.seizoen-winter { background: #e3f2fd; }
+
+.maand-naam {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--kleur-tekst-zacht);
+}
+
+.maand-knop.actief .maand-naam { color: var(--kleur-mos); }
+
+.maand-seizoen {
+  font-size: 10px;
+  color: var(--kleur-tekst-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Maand header */
+.maand-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: var(--ruimte-l);
+  flex-wrap: wrap;
+  gap: var(--ruimte-m);
+}
+
+.maand-titel {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--kleur-mos);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.seizoen-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.maand-meta {
+  font-size: 14px;
+  color: var(--kleur-tekst-dim);
+  display: block;
+  margin-top: 2px;
+}
+
+.maand-acties {
+  display: flex;
+  gap: var(--ruimte-s);
+  align-items: center;
+}
+
+/* Kalender inhoud */
+.kalender-inhoud {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ruimte-l);
+}
+
+/* Voortgang */
+.voortgang-kaart {
+  padding: var(--ruimte-m) var(--ruimte-l);
+}
+
+.voortgang-tekst {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--kleur-tekst-dim);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.voortgang-balk {
+  height: 8px;
+  background: var(--kleur-licht);
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.voortgang-vulling {
+  height: 100%;
+  background: linear-gradient(90deg, var(--kleur-woud), var(--kleur-loof));
+  border-radius: 99px;
+  transition: width 0.5s ease;
+}
+
+/* Plant acties sectie */
+.plant-acties-telling {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--kleur-tekst-dim);
+  font-family: var(--font-mono);
+}
+
+.acties-tabel {
+  display: flex;
+  flex-direction: column;
+}
+
+.actie-tabel-rij {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ruimte-m);
+  padding: var(--ruimte-m) var(--ruimte-l);
+  border-bottom: 1px solid var(--kleur-rand);
+  transition: background 0.1s;
+}
+
+.actie-tabel-rij:last-child { border-bottom: none; }
+.actie-tabel-rij:hover { background: var(--kleur-licht); }
+
+.actie-tabel-rij.status-gedaan {
+  opacity: 0.55;
+}
+
+.actie-type-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 99px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  color: var(--kleur-mos);
+  margin-top: 2px;
+}
+
+.actie-info {
+  flex: 1;
+}
+
+.actie-info strong {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--kleur-mos);
+}
+
+.actie-notitie {
+  font-size: 13px;
+  color: var(--kleur-tekst-zacht);
+  margin-top: 3px;
+  line-height: 1.4;
+}
+
+.actie-rechts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.prioriteit-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+
+.prioriteit-badge.prioriteit-hoog { background: #ffebee; color: #c62828; }
+.prioriteit-badge.prioriteit-gemiddeld { background: #fff8e1; color: #e65100; }
+.prioriteit-badge.prioriteit-laag { background: #e8f5e9; color: #2d5a27; }
+
+.actie-datum-klein {
+  font-size: 11px;
+  color: var(--kleur-tekst-dim);
+}
+
+.ai-tag {
+  font-size: 10px;
+  font-weight: 700;
+  background: #e8eaf6;
+  color: #5c6bc0;
+  padding: 1px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+}
+
+.gedaan-knop {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid var(--kleur-rand);
+  background: none;
+  cursor: pointer;
+  color: var(--kleur-tekst-dim);
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.15s;
+  margin-top: 2px;
+}
+
+.gedaan-knop:hover {
+  border-color: var(--kleur-loof);
+  background: var(--kleur-dauw);
+  color: var(--kleur-woud);
+}
+
+.gedaan-vinkje {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--kleur-woud);
+  color: white;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+@media (max-width: 768px) {
+  .maanden-nav { grid-template-columns: repeat(6, 1fr); }
+  .maand-seizoen { display: none; }
+  .maand-header { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 480px) {
+  .maanden-nav { grid-template-columns: repeat(4, 1fr); }
+  .actie-tabel-rij { flex-wrap: wrap; }
+}

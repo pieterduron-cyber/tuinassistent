@@ -1,0 +1,193 @@
+.pagina-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--kleur-oranje);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 99px;
+  margin-left: var(--ruimte-s);
+  font-family: var(--font-body);
+  vertical-align: middle;
+}
+
+.kritiek-banner {
+  background: #ffebee;
+  border: 1px solid #ef9a9a;
+  border-radius: var(--rond-s);
+  padding: var(--ruimte-m) var(--ruimte-l);
+  color: #c62828;
+  font-size: 14px;
+  margin-bottom: var(--ruimte-l);
+}
+
+.alerts-actiebalk {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--ruimte-m);
+  margin-bottom: var(--ruimte-l);
+  flex-wrap: wrap;
+}
+
+.alerts-filters {
+  display: flex;
+  align-items: center;
+  gap: var(--ruimte-m);
+}
+
+.tab-groep {
+  display: flex;
+  background: var(--kleur-wit);
+  border: 1px solid var(--kleur-rand);
+  border-radius: var(--rond-s);
+  padding: 3px;
+}
+
+.tab-groep .tab {
+  padding: 6px 16px;
+  border-radius: 4px;
+  border: none;
+  margin-bottom: 0;
+}
+
+.tab-groep .tab.actief {
+  background: var(--kleur-woud);
+  color: white;
+  border-bottom: none;
+}
+
+.alerts-knoppen {
+  display: flex;
+  gap: var(--ruimte-s);
+}
+
+/* Alert kaarten */
+.alerts-lijst {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ruimte-m);
+}
+
+.alert-kaart {
+  border-left: 4px solid transparent;
+  transition: opacity 0.2s;
+}
+
+.alert-kaart.ernst-kritiek { border-left-color: var(--kleur-rood); }
+.alert-kaart.ernst-waarschuwing { border-left-color: var(--kleur-zon); }
+.alert-kaart.ernst-info { border-left-color: #3b82f6; }
+
+.alert-kaart.gelezen { opacity: 0.7; }
+.alert-kaart.afgehandeld { opacity: 0.5; }
+
+.alert-kaart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--ruimte-m);
+  padding: var(--ruimte-l);
+  padding-bottom: var(--ruimte-s);
+}
+
+.alert-kaart-links {
+  display: flex;
+  gap: var(--ruimte-m);
+  align-items: flex-start;
+}
+
+.alert-type-icoon {
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.alert-kaart-titel-rij {
+  display: flex;
+  align-items: center;
+  gap: var(--ruimte-s);
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.ernst-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.ernst-label.ernst-kritiek { background: #ffebee; color: #c62828; }
+.ernst-label.ernst-waarschuwing { background: #fff8e1; color: #e65100; }
+.ernst-label.ernst-info { background: #e3f2fd; color: #1565c0; }
+
+.alert-type-naam {
+  font-size: 12px;
+  color: var(--kleur-tekst-dim);
+}
+
+.nieuw-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--kleur-oranje);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.alert-kaart-titel {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--kleur-mos);
+  margin-bottom: 4px;
+  font-family: var(--font-body);
+}
+
+.alert-plant-tag {
+  font-size: 12px;
+  color: var(--kleur-woud);
+  background: var(--kleur-dauw);
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+
+.alert-kaart-status {
+  flex-shrink: 0;
+}
+
+.afgehandeld-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--kleur-woud);
+  background: var(--kleur-dauw);
+  padding: 4px 12px;
+  border-radius: 99px;
+}
+
+.alert-acties-knoppen {
+  display: flex;
+  gap: var(--ruimte-s);
+}
+
+.alert-kaart-bericht {
+  font-size: 14px;
+  color: var(--kleur-tekst-zacht);
+  line-height: 1.6;
+  padding: 0 var(--ruimte-l) var(--ruimte-m);
+}
+
+.alert-datum {
+  display: block;
+  font-size: 12px;
+  color: var(--kleur-tekst-dim);
+  padding: 0 var(--ruimte-l) var(--ruimte-m);
+}
+
+@media (max-width: 600px) {
+  .alerts-actiebalk { flex-direction: column; align-items: flex-start; }
+  .alert-kaart-header { flex-direction: column; }
+}

@@ -1,0 +1,358 @@
+/* Stappen indicator */
+.stappen-indicator {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--ruimte-xl);
+  background: var(--kleur-wit);
+  border: 1px solid var(--kleur-rand);
+  border-radius: var(--rond-m);
+  padding: var(--ruimte-l);
+}
+
+.stap-item {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.stap-cirkel {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--kleur-licht);
+  border: 2px solid var(--kleur-rand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--kleur-tekst-dim);
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+.stap-item.actief .stap-cirkel {
+  background: var(--kleur-woud);
+  border-color: var(--kleur-woud);
+  color: white;
+}
+
+.stap-item.gedaan .stap-cirkel {
+  background: var(--kleur-loof);
+  border-color: var(--kleur-loof);
+  color: white;
+}
+
+.stap-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--kleur-tekst-dim);
+  margin-left: 10px;
+  white-space: nowrap;
+}
+
+.stap-item.actief .stap-label { color: var(--kleur-woud); font-weight: 600; }
+.stap-item.gedaan .stap-label { color: var(--kleur-loof); }
+
+.stap-lijn {
+  flex: 1;
+  height: 2px;
+  background: var(--kleur-rand);
+  margin: 0 var(--ruimte-s);
+}
+
+.stap-item.gedaan .stap-lijn { background: var(--kleur-loof); }
+
+/* Dropzone */
+.dropzone {
+  border: 2px dashed var(--kleur-rand);
+  border-radius: var(--rond-m);
+  padding: var(--ruimte-2xl);
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  background: var(--kleur-licht);
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dropzone:hover, .dropzone.actief {
+  border-color: var(--kleur-loof);
+  background: var(--kleur-dauw);
+}
+
+.dropzone.heeft-foto {
+  border-style: solid;
+  border-color: var(--kleur-loof);
+  padding: var(--ruimte-m);
+  background: var(--kleur-wit);
+}
+
+.dropzone-inhoud {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--ruimte-s);
+}
+
+.dropzone-icoon { font-size: 48px; }
+
+.dropzone-inhoud h3 {
+  font-size: 18px;
+  color: var(--kleur-mos);
+}
+
+.dropzone-inhoud p {
+  font-size: 14px;
+  color: var(--kleur-tekst-zacht);
+}
+
+.dropzone-hint {
+  font-size: 12px;
+  color: var(--kleur-tekst-dim);
+}
+
+.foto-preview {
+  position: relative;
+  width: 100%;
+  max-height: 400px;
+  overflow: hidden;
+  border-radius: var(--rond-s);
+}
+
+.foto-preview img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  display: block;
+}
+
+.foto-verwijder {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-acties {
+  display: flex;
+  gap: var(--ruimte-m);
+  align-items: center;
+  justify-content: center;
+  margin-top: var(--ruimte-l);
+  flex-wrap: wrap;
+}
+
+.laad-dot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255,255,255,0.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+/* Stap kaart */
+.stap-kaart {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.valideer-rij {
+  align-items: start;
+}
+
+/* AI resultaat */
+.ai-resultaat .kaart-inhoud { padding: var(--ruimte-l); }
+
+.ai-foto {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: var(--rond-s);
+  margin-bottom: var(--ruimte-m);
+}
+
+.confidence-badge {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 10px;
+  background: var(--kleur-dauw);
+  color: var(--kleur-woud);
+  border-radius: 99px;
+  border: 1px solid var(--kleur-munt);
+}
+
+.ai-plantnaam {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--kleur-mos);
+  margin-bottom: 2px;
+}
+
+.ai-latijn {
+  font-style: italic;
+  color: var(--kleur-tekst-dim);
+  font-size: 14px;
+  margin-bottom: var(--ruimte-m);
+}
+
+.ai-beschrijving {
+  font-size: 14px;
+  color: var(--kleur-tekst-zacht);
+  line-height: 1.6;
+  margin-bottom: var(--ruimte-m);
+}
+
+.ai-sectie {
+  margin-bottom: var(--ruimte-m);
+}
+
+.ai-sectie strong {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--kleur-tekst-dim);
+  margin-bottom: 6px;
+}
+
+.ai-sectie ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.ai-sectie ul li {
+  font-size: 13px;
+  color: var(--kleur-tekst-zacht);
+  padding-left: 14px;
+  position: relative;
+}
+
+.ai-sectie ul li::before {
+  content: '·';
+  position: absolute;
+  left: 4px;
+  color: var(--kleur-loof);
+}
+
+.ai-badges {
+  display: flex;
+  gap: var(--ruimte-s);
+  flex-wrap: wrap;
+}
+
+.ai-badge {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-weight: 500;
+}
+
+.ai-badge.groen { background: #e8f5e9; color: #2d5a27; }
+.ai-badge.rood { background: #ffebee; color: #c62828; }
+
+/* Stap knoppen */
+.stap-knoppen {
+  display: flex;
+  gap: var(--ruimte-m);
+  justify-content: space-between;
+  margin-top: var(--ruimte-l);
+  padding-top: var(--ruimte-l);
+  border-top: 1px solid var(--kleur-rand);
+}
+
+/* Zorg tips */
+.zorg-tips-sectie {
+  background: var(--kleur-dauw);
+  border-radius: var(--rond-s);
+  padding: var(--ruimte-m);
+  margin-bottom: var(--ruimte-m);
+}
+
+.zorg-tips-sectie strong {
+  display: block;
+  font-size: 13px;
+  color: var(--kleur-woud);
+  margin-bottom: var(--ruimte-s);
+}
+
+.zorg-tips-sectie ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.zorg-tips-sectie li {
+  font-size: 13px;
+  color: var(--kleur-tekst-zacht);
+  padding-left: 16px;
+  position: relative;
+}
+
+.zorg-tips-sectie li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--kleur-loof);
+  font-size: 11px;
+}
+
+/* Bevestig overzicht */
+.bevestig-overzicht {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ruimte-l);
+}
+
+.bevestig-foto {
+  max-height: 240px;
+  object-fit: cover;
+  width: 100%;
+  border-radius: var(--rond-s);
+}
+
+.overzicht-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--ruimte-m);
+}
+
+.overzicht-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: var(--ruimte-m);
+  background: var(--kleur-licht);
+  border-radius: var(--rond-s);
+}
+
+.overzicht-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--kleur-tekst-dim);
+}
+
+.overzicht-waarde {
+  font-size: 15px;
+  color: var(--kleur-mos);
+  font-weight: 500;
+}
