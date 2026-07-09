@@ -275,7 +275,7 @@ async function setup() {
   console.log(`NOTION_ACTIES_DB_ID=${actiesDbId}`);
   console.log(`NOTION_ALERTS_DB_ID=${alertsDbId}`);
   console.log('\nVoeg ook toe:');
-  console.log('NOTION_TOKEN=ntn_F550394785127VFEEv7x6ecBnp6X9LgdKt8rHMepTW0gpo');
+  console.log('process.env.NOTION_TOKEN');
   console.log('ANTHROPIC_API_KEY=<jouw sleutel>');
   console.log('OPENWEATHER_API_KEY=<optioneel, voor weersalerts>');
 }
