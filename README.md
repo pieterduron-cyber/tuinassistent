@@ -57,7 +57,7 @@ git push -u origin main
 
 **Stap 3:** Run het setup script:
 ```bash
-NOTION_TOKEN=ntn_F550394785127VFEEv7x6ecBnp6X9LgdKt8rHMepTW0gpo node setup-notion.js
+NOTION_TOKEN=jouw_notion_token_hier node setup-notion.js
 ```
 
 Het script maakt 3 databases aan en print de IDs.
@@ -82,7 +82,7 @@ In Netlify dashboard → Site settings → Environment variables, voeg toe:
 
 | Variabele | Waarde |
 |---|---|
-| `NOTION_TOKEN` | `ntn_F550394785127VFEEv7x6ecBnp6X9LgdKt8rHMepTW0gpo` |
+| `NOTION_TOKEN` | `jouw_notion_token_hier` |
 | `ANTHROPIC_API_KEY` | jouw Anthropic API sleutel |
 | `NOTION_PLANTEN_DB_ID` | ID uit setup script |
 | `NOTION_ACTIES_DB_ID` | ID uit setup script |
