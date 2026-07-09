@@ -7,7 +7,7 @@
  * Vereiste: NOTION_TOKEN in .env of als env var
  */
 
-const NOTION_TOKEN = process.env.NOTION_TOKEN || 'ntn_F550394785127VFEEv7x6ecBnp6X9LgdKt8rHMepTW0gpo';
+const NOTION_TOKEN = process.env.NOTION_TOKEN || 'process.env.NOTION_TOKEN';
 const NOTION_API = 'https://api.notion.com/v1';
 
 const headers = {
